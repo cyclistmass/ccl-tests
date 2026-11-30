@@ -4,6 +4,7 @@
 ;;; depends on where objects are; a failing run names the bad variant.
 
 (load (merge-pathnames "../load.lisp" *load-truename*))
+(load-tests :ccl nil :stress nil)
 
 (defun ki317-strip-addresses (s)
   ;; An address in the disassembly (#x...) differs from compile to compile.
